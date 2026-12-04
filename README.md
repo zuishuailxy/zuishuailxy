@@ -12,7 +12,7 @@
 | 项目 | 一句话 | 技术栈 | 链接 |
 |---|---|---|---|
 | **Agentic RAG 知识库** | 企业知识库问答：三类索引 + 混合检索 + RRF + Reranker，答案带引用可溯源，206 条评测集，难例 hit@1 0.706→0.941 | Python / FastAPI · LangChain / LangGraph · PostgreSQL + pgvector · Elasticsearch · Neo4j · React 19 + TS | [my-rag](https://github.com/zuishuailxy/my-rag) |
-| **tiny-claw 自主编码 Agent 运行时** | 自托管编码 Agent：自研 Agent Loop、6 档上下文淘汰、21 错误码 + 20 条恢复提示、MCP 接入、高危命令飞书审批（fail-closed），265 单测离线全绿 | Python / asyncio · DeepSeek（OpenAI + Anthropic 双协议）· MCP · 飞书开放平台 | [tiny-claw](https://github.com/zuishuailxy/tiny-claw) |
+| **tiny-claw 自主编码 Agent 运行时** | 自托管编码 Agent：自研 Agent Loop、6 档上下文淘汰、21 错误码 + 20 条恢复提示、MCP 接入、高危命令飞书审批（fail-closed），266 单测离线全绿 | Python / asyncio · DeepSeek（OpenAI + Anthropic 双协议）· MCP · 飞书开放平台 | [tiny-claw](https://github.com/zuishuailxy/tiny-claw) |
 | **学员管理平台（在线 Demo）** | 教育机构学员管理闭环：建档 → 试听 → 结果 → 跟进任务；服务端规则 + DB 约束双重兜底，AI 摘要异步降级 | FastAPI · PostgreSQL · React 18 + TS · Ant Design | [代码](https://github.com/zuishuailxy/student-admin-system) · [在线体验](https://student-admin-demo.onrender.com) |
 | **leo-api 全栈 API** | Express + MySQL 全栈 API：22 个迁移、JWT 三层权限、Redis Pub/Sub 跨进程 SSE | Node.js / Express · MySQL · Redis · Docker | [代码](https://github.com/zuishuailxy/KnowledgeBase/tree/master/full-stack/leo-api) |
 
