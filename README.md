@@ -3,6 +3,8 @@
 > 4 年联想全球电商前端 + 1 年日本全栈交付｜近一年专注 AI 应用与 Agent 工程
 > 目标方向：**AI Agent 开发 / AI 应用全栈**（成都 / 远程）
 
+**个人主页：[li-xiaoyang-portfolio.onrender.com](https://li-xiaoyang-portfolio.onrender.com/)** — 6 个作品的完整设计、可复跑数字与已知边界
+
 ---
 
 ## 代表作
